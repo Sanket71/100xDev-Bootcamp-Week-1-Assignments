@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flex-Layout</title>
+  </head>
+  <style>
+    * {
+      margin: 0px;
+      padding: 0px;
+      box-sizing: border-box;
+    }
+    .container {
+      margin: 8px 0px 0px 20px;
+      display: flex;
+      width: 1200px;
+      justify-content: center;
+      height: 100px;
+    }
+    .left {
+      background-color: red;
+      flex-grow: 1;
+    }
+    .right {
+      background-color: blue;
+      flex-grow: 2;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="left">
+        <h1>Left</h1>
+      </div>
+      <div class="right">
+        <h1>right</h1>
+      </div>
+    </div>
+  </body>
+</html>

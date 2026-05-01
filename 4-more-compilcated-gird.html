@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Complicated-Grid</title>
+    <style>
+      .container {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 10px;
+        width: 1200px;
+        height: 200px;
+      }
+      .left {
+        text-align: center;
+      }
+
+      .right {
+        background-color: blue;
+      }
+      .left-side {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: red;
+      }
+      .grid1 {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="left-side">
+        <div class="left">
+          <div>
+            <h1>Left</h1>
+          </div>
+          <div>
+            <h2>
+              text text text text text text text text text text text text text
+            </h2>
+          </div>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="grid1">
+          <h1>col1</h1>
+          <h1>col2</h1>
+          <h1>col3</h1>
+          <h1>col4</h1>
+          <h1>col5</h1>
+          <h1>col6</h1>
+          <h1>col7</h1>
+          <h1>col8</h1>
+          <h1>col9</h1>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
